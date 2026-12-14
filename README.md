@@ -1,8 +1,8 @@
-<h1 align="center">Hola! Sóc en David Ballesteros 👋</h1>
+<h1 align="center">David Ballesteros</h1>
 
 <p align="center">
-  Estudiant de <strong>CFGS ASIX</strong> · Administració de sistemes, xarxes i ciberseguretat<br/>
-  <em>Aprenent fent — construeixo petites eines reals en Python i Rust.</em>
+  <strong>Administració de sistemes · Ciberseguretat</strong><br/>
+  Estudiant d'ASIX · Construeixo eines open-source · Aprenc fent
 </p>
 
 <p align="center">
@@ -13,13 +13,13 @@
 
 ---
 
-### 👨‍💻 Sobre mi
+### Sobre mi
 
-- 🎓 Estudiant del **CFGS en Administració de Sistemes Informàtics en Xarxa (ASIX)**.
-- 🔒 M'interessa especialment la **ciberseguretat** i l'**administració de sistemes**.
-- 🛠️ També el **muntatge i manteniment de PC** i les **xarxes**.
-- 🐍 Programo en **Python** i estic aprenent **Rust** construint projectes de debò, amb tests i documentació.
-- 💡 Curiós i constant: m'agrada entendre com funcionen les coses per dins.
+Hola! Sóc en David, estudiant del **CFGS en Administració de Sistemes Informàtics en Xarxa (ASIX)**, apassionat per l'**administració de sistemes** i la **ciberseguretat**.
+
+M'agrada aprendre **construint**: desenvolupo petites eines open-source en **Python** —i ara també en **Rust**—, cadascuna amb els seus tests, la seva documentació i integració contínua, com les faria en un projecte de debò. Vinc del món del **muntatge i manteniment de PC** i les **xarxes**, i cada projecte és una excusa per entendre com funcionen les coses per dins.
+
+Sempre amb ganes d'aprendre coses noves i de millorar el que ja tinc. 🚀
 
 ---
 
