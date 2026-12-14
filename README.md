@@ -1,47 +1,69 @@
-# 👋 Hola! Sóc en David Ballesteros  
+<h1 align="center">Hola! Sóc en David Ballesteros 👋</h1>
 
-🎓 Estudiant del **CFGS en Administració de Sistemas Informátics en Xarxa (ASIX)**.  
-🔧 M’interessa especialment el **muntatge i manteniment de PC** i el camp de la **ciberseguretat**.  
-💡 Em considero curiós, constant i amb ganes de seguir aprenent sempre coses noves del món tecnològic.  
+<p align="center">
+  Estudiant de <strong>CFGS ASIX</strong> · Administració de sistemes, xarxes i ciberseguretat<br/>
+  <em>Aprenent fent — construeixo petites eines reals en Python i Rust.</em>
+</p>
 
----
-
-## 🔎 Què he fet fins ara?  
-- 🖥️ **Muntatge i manteniment de PC**: instal·lació de maquinari, configuració de sistemes i resolució d’incidències bàsiques.  
-- 🔒 **Ciberseguretat**: bones pràctiques de seguretat, control d’usuaris i protecció bàsica en xarxes.  
-- 🐧 **Linux**: administració inicial en entorns basats en Debian (Ubuntu Server, etc.).  
-- 💻 **Windows**: experiència tant d’usuari com d’administració bàsica.  
-- 🐍 **Python**: petits scripts i programes senzills per practicar la lògica de programació.  
-- 🌐 **Xarxes i virtualització**: muntatge d’entorns simples amb màquines virtuals i configuració de xarxes locals.  
+<p align="center">
+  <img src="https://img.shields.io/badge/àmbit-sistemes%20%26%20ciberseguretat-6E56CF" alt="àmbit" />
+  <img src="https://img.shields.io/badge/aprenent-Rust-orange?logo=rust&logoColor=white" alt="aprenent Rust" />
+  <img src="https://komarev.com/ghpvc/?username=davidballesteross&label=Visites&color=0e75b6&style=flat" alt="visites al perfil" />
+</p>
 
 ---
 
-## 🛠️ Coneixements i eines  
-- **Àmbits clau**: Muntatge de PC · Ciberseguretat bàsica  
-- **Entorns**: Linux · Windows · macOS  
-- **Programació**: Python (nivell inicial)  
-- **Altres**: Virtualització · Xarxes · Administració de sistemes  
+### 👨‍💻 Sobre mi
+
+- 🎓 Estudiant del **CFGS en Administració de Sistemes Informàtics en Xarxa (ASIX)**.
+- 🔒 M'interessa especialment la **ciberseguretat** i l'**administració de sistemes**.
+- 🛠️ També el **muntatge i manteniment de PC** i les **xarxes**.
+- 🐍 Programo en **Python** i estic aprenent **Rust** construint projectes de debò, amb tests i documentació.
+- 💡 Curiós i constant: m'agrada entendre com funcionen les coses per dins.
 
 ---
 
-## 📚 Actualment aprenent  
-- Estratègies i tècniques de ciberseguretat  
-- Funcions avançades de Linux i Windows  
-- Fonaments de xarxes  
-- Administració i gestió de sistemes informàtics  
+### 🧰 Coneixements i eines
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Xarxes-%26%20Virtualització-555" alt="Xarxes i virtualització" />
+</p>
 
 ---
 
-## 🎯 Objectiu personal  
-Fer créixer les meves habilitats per convertir-me en un **tècnic de confiança** capaç de resoldre problemes i aportar solucions útils i creatives.  
+### 📌 Projectes destacats
+
+| Projecte | Què és | Fet amb |
+|----------|--------|---------|
+| 🔎 **[seekr](https://github.com/davidballesteross/seekr)** | Eina de cerca de text per terminal (estil grep): recursiva, amb colors, regex i stdin | Rust |
+| 🔐 **[passforge](https://github.com/davidballesteross/passforge)** | Generador i gestor de contrasenyes xifrat (Fernet · scrypt) | Python |
+| 🦅 **[porthawk](https://github.com/davidballesteross/porthawk)** | Escàner de ports TCP asíncron, sense dependències | Python · asyncio |
+| ⚒️ **[apiforge](https://github.com/davidballesteross/apiforge)** | Plantilla d'API amb FastAPI: auth JWT, BD asíncrona i rate limiting | FastAPI |
 
 ---
 
-## Links Projectes
+### 📚 Actualment aprenent
 
-- [Projectes Escola Pia](https://github.com/davidballesteross/projectes-escola-pia)
-  
-- [Projectes Ins Manuel Velazquez Montalban](https://github.com/davidballesteross/Lliuraments-2627)
+- Estratègies i tècniques de **ciberseguretat**
+- **Rust** i programació de sistemes
+- Desenvolupament **backend** amb Python i FastAPI
+- Fonaments de **xarxes** i administració de Linux
 
-- [Projecte Personal](https://github.com/davidballesteross/bet365_bot.)
+---
 
+### 📊 Estadístiques
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=davidballesteross&show_icons=true&hide_border=true&theme=tokyonight" alt="estadístiques" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidballesteross&layout=compact&hide_border=true&theme=tokyonight" alt="llenguatges" />
+</p>
+
+---
+
+<p align="center"><sub>⭐ Fes un cop d'ull als projectes — qualsevol comentari o estrella és benvingut.</sub></p>
