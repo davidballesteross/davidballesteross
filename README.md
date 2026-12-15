@@ -72,6 +72,8 @@ Always looking to learn new technologies and improve my existing skills.
 
 | Project | Description | Built With |
 |----------|--------|---------|
+| 🛡️ **[authsentinel](https://github.com/davidballesteross/authsentinel)** | SSH intrusion detection: finds brute force, password spraying, user enumeration and successful break-ins in auth logs, and exports iptables/nftables blocklists | Python |
+| 🔒 **[hardencheck](https://github.com/davidballesteross/hardencheck)** | Linux hardening auditor: 22 checks (SSH, accounts, permissions, kernel, network, updates), a 0-100 score and the exact fix for every failure | Python |
 | 🔎 **[seekr](https://github.com/davidballesteross/seekr)** | Recursive command-line text search tool (grep-like), featuring colors, regex and stdin support | Rust |
 | 🔐 **[passforge](https://github.com/davidballesteross/passforge)** | Encrypted password generator and manager (Fernet · scrypt) | Python |
 | 🦅 **[porthawk](https://github.com/davidballesteross/porthawk)** | Asynchronous TCP port scanner with no external dependencies | Python · asyncio |
