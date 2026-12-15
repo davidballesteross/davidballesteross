@@ -22,9 +22,9 @@ Always looking to learn new technologies and improve my existing skills.
 
 ---
 
-### 🚀 Tecnologías y Herramientas
+### 🚀 Technologies & Tools
 
-#### 💻 Sistemas Operativos y Administración
+#### 💻 Operating Systems & Administration
 <p>
   <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,windows&perline=8" alt="linux,debian,ubuntu,windows" />
 </p>
@@ -32,13 +32,13 @@ Always looking to learn new technologies and improve my existing skills.
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNGw5LjgtMS4zdjkuNEgwem0xMS0xLjVMMjQgMHYxMS40SDExek0wIDEyLjVoOS44djkuNEwwIDIwLjZ6bTExIDBoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4%3D" alt="Windows Server" />
 </p>
 
-#### 🔧 Virtualización y Contenedores
+#### 🔧 Virtualization & Containers
 <p>
   <img src="https://img.shields.io/badge/IsardVDI-2E3B4E?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="IsardVDI" />
   <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
 </p>
 
-#### 🌐 Redes y Servicios
+#### 🌐 Networking & Services
 <p>
   <img src="https://skillicons.dev/icons?i=nginx&perline=8" alt="nginx" />
 </p>
@@ -48,7 +48,7 @@ Always looking to learn new technologies and improve my existing skills.
   <img src="https://img.shields.io/badge/DHCP-FF6B6B?style=for-the-badge&logo=cisco&logoColor=white" alt="DHCP" />
 </p>
 
-#### 🔒 Seguridad y Herramientas
+#### 🔒 Security Tools
 <p>
   <img src="https://skillicons.dev/icons?i=kali&perline=8" alt="kali" />
 </p>
@@ -56,12 +56,12 @@ Always looking to learn new technologies and improve my existing skills.
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 </p>
 
-#### 📝 Scripting y Desarrollo
+#### 📝 Scripting & Development
 <p>
   <img src="https://skillicons.dev/icons?i=bash,python,powershell,rust&perline=8" alt="bash,python,powershell,rust" />
 </p>
 
-#### 🛠️ Otras herramientas
+#### 🛠️ Other Tools
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,md&perline=8" alt="git,github,md" />
 </p>
