@@ -91,8 +91,6 @@ Always looking to learn new technologies and improve my existing skills.
 ### 📊 GitHub Statistics
 
 
-### 📊 GitHub Statistics
-
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=davidballesteross&show_icons=true&hide_border=true&count_private=true&theme=tokyonight"
