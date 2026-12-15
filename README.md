@@ -94,24 +94,18 @@ Always looking to learn new technologies and improve my existing skills.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davidballesteross&theme=tokyonight"
-    height="180"
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=davidballesteross&show_icons=true&hide_border=true&count_private=true&theme=tokyonight"
+    height="195"
     alt="GitHub statistics"
   />
-  <img 
+  <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidballesteross&layout=compact&hide_border=true&theme=tokyonight"
-    height="180"
+    height="195"
     alt="Most used languages"
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=davidballesteross&show_icons=true&hide_border=true&count_private=true&hide=issues,contribs&show=prs_merged,prs_merged_percentage&theme=tokyonight"
-    alt="GitHub activity"
-  />
-</p>
 
 
 ---
