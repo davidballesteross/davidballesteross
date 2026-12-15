@@ -1,4 +1,4 @@
-# <h1 align="center">David Ballesteros</h1>
+<h1 align="center">David Ballesteros</h1>
 
 <p align="center">
   <strong>Systems Administration · Cybersecurity</strong><br/>
@@ -8,7 +8,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/field-systems%20%26%20cybersecurity-6E56CF" alt="field" />
   <img src="https://img.shields.io/badge/learning-Rust-orange?logo=rust&logoColor=white" alt="learning Rust" />
-  <img src="https://komarev.com/ghpvc/?username=davidballesteross&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
 ---
@@ -60,7 +59,7 @@ Always looking to learn new technologies and improve my existing skills.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=davidballesteross&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=davidballesteross&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&theme=tokyonight" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidballesteross&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 </p>
 
